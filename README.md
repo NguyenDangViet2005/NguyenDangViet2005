@@ -134,10 +134,7 @@ Mục tiêu của mình là tạo ra các **ứng dụng thực tế, hữu ích
 <h2>📈 Hoạt động trên GitHub</h2>
 <div align="center">
   <div>
-  <img src="https://github-readme-stats.vercel.app/api?username=NguyenDangViet2005&show_icons=true&theme=radical&hide_border=true&count_private=true" height="180px"/>
-  </div>
-  <div>
-  <img src="https://streak-stats.demolab.com?user=NguyenDangViet2005&theme=radical&hide_border=true" height="180px"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NguyenDangViet2005&theme=radical"/>
   </div>
 </div>  
 </td>
@@ -147,13 +144,19 @@ Mục tiêu của mình là tạo ra các **ứng dụng thực tế, hữu ích
 
 
 ## 🧠 Biểu đồ hoạt động & ngôn ngữ
-
-<div align="center">
+<table>
+<tr>
+<td width="70%" valign="top">
+<div>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=NguyenDangViet2005&theme=react-dark&hide_border=true&area=true" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NguyenDangViet2005&theme=radical&hide_border=true&layout=compact&langs_count=8" height="180px"/>
 </div>
-
+</td>
+<td width="30%" valign="top">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NguyenDangViet2005&theme=radical"/>
+</td>
+</tr>
+</table>
+  
 ---
 
 <div>
