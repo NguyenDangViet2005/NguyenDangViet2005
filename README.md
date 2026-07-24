@@ -134,7 +134,7 @@ Mục tiêu của mình là tạo ra các **ứng dụng thực tế, hữu ích
 <h2>📈 Hoạt động trên GitHub</h2>
 <div align="center">
   <div>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NguyenDangViet2005&theme=radical"/>
+  <img src="https://streak-stats.demolab.com/?user=NguyenDangViet2005&theme=radical&hide_border=true"/>
   </div>
 </div>  
 </td>
