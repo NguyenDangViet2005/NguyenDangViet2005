@@ -56,7 +56,7 @@ Mình luôn đặt trọng tâm vào việc thiết kế hệ thống có khả 
 Mình hướng đến việc trở thành **Fullstack Developer chuyên sâu về kiến trúc hệ thống và tối ưu hiệu năng.**
 Mục tiêu của mình là tạo ra các **ứng dụng thực tế, hữu ích và có giá trị lâu dài cho người dùng**, đồng thời xây dựng **môi trường code sạch (Clean Architecture), thành phần tái sử dụng cao (Reusable Components), và hệ thống backend có khả năng mở rộng linh hoạt (Scalable Backend Infrastructure).**
 
-📫 **Liên hệ:** [Vietnguyen.1022005@gmail.com](mailto:Vietnguyen.1022005@gmail.com)
+📫 **Liên hệ:** [Vietnguyen.1022005@gmail.com](mailto:Vietnguyen.1022005@gmail.com) 🌐 Portfolio: [nguyendangviet.me](https://www.nguyendangviet.me)
 
 ---
 
